@@ -1,14 +1,9 @@
 {
   "version": "1.0",
   "updatedAt": "2026-12-13",
-  "corelVersions": [
-    {
   "_ghi_chu": "Mau link tai truc tiep: https://drive.usercontent.google.com/download?export=download&confirm=t&id=DAY_LA_ID_FILE",
   "version": "1.0",
-  "categories": [
-    ...
-  ]
-}
+  "corelVersions": [
     {
       "id": "corel-x8",
       "name": "Corel X8 (Ưu tiên)",

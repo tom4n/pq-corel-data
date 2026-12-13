@@ -25,12 +25,6 @@
       "name": "Corel 2017",
       "fileName": "Corel_2017.zip",
       "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTE0c1dBSjVrTjJJRXVrNUFfWWNOQWZHcnk0QUhxVmVYZSZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
-    },
-    {
-      "id": "corel-test2-5611",
-      "name": "test2",
-      "fileName": "test2.zip",
-      "encodedUrl": "aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3JlZWwvMzAwMzExODE0MjMxNTI3Mjk="
     }
   ],
   "cdrTemplates": [
@@ -68,6 +62,12 @@
       "id": "cdr-test1-5605",
       "name": "test1",
       "fileName": "test1.zip",
+      "encodedUrl": "aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3JlZWwvMzAwMzExODE0MjMxNTI3Mjk="
+    },
+    {
+      "id": "corel-test2-5611",
+      "name": "test2",
+      "fileName": "test2.zip",
       "encodedUrl": "aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3JlZWwvMzAwMzExODE0MjMxNTI3Mjk="
     }
   ],

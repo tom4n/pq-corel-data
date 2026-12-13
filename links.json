@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-13",
+  "corelVersions": [
+    {
+      "id": "corel-x8",
+      "name": "Corel X8 (Ưu tiên)",
+      "fileName": "Corel_X8.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTFuN0p1V0MtM0hpa2hNRjFVTnVuZU1aLXVBRnNYRmVPViZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "corel-2021",
+      "name": "Corel 2021 (Ưu tiên)",
+      "fileName": "Corel_2021.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTF5cFZzY093R245SHRRTVNrSUhfT24yWmxlb1J5OFp2YiZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "corel-2022",
+      "name": "Corel 2022",
+      "fileName": "Corel_2022.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTFVWGdnenpNeUliQWxheWNVU2x3YUNMMnRDUVNYc0hLVyZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "corel-2017",
+      "name": "Corel 2017",
+      "fileName": "Corel_2017.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTE0c1dBSjVrTjJJRXVrNUFfWWNOQWZHcnk0QUhxVmVYZSZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    }
+  ],
+  "cdrTemplates": [
+    {
+      "id": "cdr-hoa-tong-hop",
+      "name": "Mẫu hoa tổng hợp",
+      "fileName": "Mau_Hoa_Tong_Hop.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTFTeDliYzdYVGNIdE94aTZEN1dwdnRBNUJ4U0JkOGpHaCZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "cdr-20-11",
+      "name": "Mẫu 20-11 (Ảnh)",
+      "fileName": "Mau_20_11.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTF4QkdjYkcySUMzcmlFUG80X3ZfbjFOQWRkdWZqYmQ5ViZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "cdr-thiep-cuoi",
+      "name": "Mẫu thiệp cưới",
+      "fileName": "Mau_Thiep_Cuoi.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTF2bW9oYkJtbDRoT0dWM0o5NzFrY21rOVNmd0hnaUUwOSZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "cdr-in-le-dam-hoi",
+      "name": "In lễ dạm hỏi",
+      "fileName": "In_Le_Dam_Hoi.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTEzOVdnTWs0NmJESERHNEdoOG5ESENpQ2VRNFhHanpNVSZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "cdr-ao-bong-da",
+      "name": "Mẫu áo bóng đá",
+      "fileName": "Mau_Ao_Bong_Da.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTFUeUYyLTF2RFAxaDRVT0R4RzdZVk1nblNoRVhhMm1ZYSZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    }
+  ],
+  "fonts": [
+    {
+      "id": "extra-ha-ver-corel-64",
+      "name": "Tool hạ ver Corel 64 bit (Tool)",
+      "fileName": "Tool_Ha_Ver_Corel_64bit.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTFMWVNRdmhPaHh3UDVEWUJKQjVmWnFhOGpTaXhaYXRfQiZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    },
+    {
+      "id": "extra-font-utm",
+      "name": "Phông chữ UTM",
+      "fileName": "Phong_Chu_UTM.zip",
+      "encodedUrl": "aHR0cHM6Ly9kcml2ZS51c2VyY29udGVudC5nb29nbGUuY29tL2Rvd25sb2FkP2lkPTFvcTFNQ0ZPdE9WOUhxTWQ1TTBhY09NUVZHWEt5YTR3XyZleHBvcnQ9ZG93bmxvYWQmY29uZmlybT10"
+    }
+  ]
+}
